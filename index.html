@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MATH 338 - Complete Exam 1 Study Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 4px solid #3498db;
+        }
+        
+        h2 {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px;
+            margin: 30px 0 20px 0;
+            border-radius: 8px;
+            font-size: 1.8em;
+        }
+        
+        h3 {
+            color: #2c3e50;
+            font-size: 1.4em;
+            margin: 20px 0 10px 0;
+            text-decoration: underline;
+            text-decoration-color: #3498db;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+        }
+        
+        .subsection {
+            margin-bottom: 25px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+        }
+        
+        .formula-box {
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+            border: 2px solid #2196f3;
+        }
+        
+        .formula-box-purple {
+            background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+            border: 2px solid #9c27b0;
+        }
+        
+        .formula-box-green {
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+            border: 2px solid #4caf50;
+        }
+        
+        .formula-box-orange {
+            background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%);
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+            border: 2px solid #ff9800;
+        }
+        
+        .formula-box-red {
+            background: linear-gradient(135deg, #ffebee 0%, #ffcdd2 100%);
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+            border: 2px solid #f44336;
+        }
+        
+        .formula-box-yellow {
+            background: linear-gradient(135deg, #fffde7 0%, #fff9c4 100%);
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+            border: 2px solid #fbc02d;
+        }
+        
+        .formula {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #1a237e;
+            margin: 10px 0;
+        }
+        
+        .highlight {
+            background: #ffeb3b;
+            padding: 8px 12px;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+            margin: 5px 0;
+        }
+        
+        ul, ol {
+            margin-left: 40px;
+            margin-top: 10px;
+        }
+        
+        li {
+            margin: 8px 0;
+        }
+        
+        .tip {
+            background: #e8f5e9;
+            padding: 15px;
+            border-left: 5px solid #4caf50;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        
+        .warning {
+            background: #fff3e0;
+            padding: 15px;
+            border-left: 5px solid #ff9800;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        
+        .important {
+            background: #ffebee;
+            padding: 15px;
+            border-left: 5px solid #f44336;
+            margin: 15px 0;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        
+        .exam-info {
+            background: linear-gradient(135deg, #37474f 0%, #546e7a 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+        
+        .memory-aid {
+            background: linear-gradient(135deg, #b3e5fc 0%, #81d4fa 100%);
+            padding: 25px;
+            border-radius: 10px;
+            margin: 30px 0;
+            border: 3px solid #0288d1;
+        }
+        
+        .good-luck {
+            text-align: center;
+            font-size: 2em;
+            font-weight: bold;
+            background: linear-gradient(135deg, #c8e6c9 0%, #a5d6a7 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 40px 0;
+            border: 4px solid #4caf50;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        
+        th {
+            background: #3498db;
+            color: white;
+        }
+        
+        tr:nth-child(even) {
+            background: #f2f2f2;
+        }
+        
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 15px 0;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 1.8em;
+            }
+            
+            h2 {
+                font-size: 1.4em;
+            }
+            
+            h3 {
+                font-size: 1.2em;
+            }
+            
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .container {
+                box-shadow: none;
+                padding: 20px;
+            }
+            
+            h2 {
+                page-break-before: always;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>MATH 338 - COMPLETE EXAM 1 STUDY GUIDE</h1>
+        
+        <!-- CHAPTER 1 -->
+        <div class="section">
+            <h2>CHAPTER 1: INTRODUCTION TO DATA</h2>
+            
+            <div class="subsection">
+                <h3>Six Steps of Statistical Investigation</h3>
+                <ol>
+                    <li><b>Step 1:</b> Ask a research question</li>
+                    <li><b>Step 2:</b> Design a study and collect data</li>
+                    <li><b>Step 3:</b> Explore the data</li>
+                    <li><b>Step 4:</b> Draw inferences</li>
+                    <li><b>Step 5:</b> Formulate conclusions</li>
+                    <li><b>Step 6:</b> Look back and ahead (limitations)</li>
+                </ol>
+            </div>
+
+            <div class="subsection">
+                <h3>Key Definitions</h3>
+                <p><b>Statistics:</b> Science of learning/reasoning from data</p>
+                <p><b>Cases (Observational Units):</b> Objects described by data</p>
+                <p><b>Variables:</b> Characteristics of each case</p>
+                <p><b>Population:</b> ALL observational units of interest</p>
+                <p><b>Sample:</b> SOME (not all) observational units</p>
+                <p><b>Parameter:</b> Numerical summary of POPULATION (μ, σ, N)</p>
+                <p><b>Statistic:</b> Numerical summary of SAMPLE (x̄, s, n)</p>
+            </div>
+
+            <div class="subsection">
+                <h3>Types of Variables</h3>
+                <p style="font-weight: bold; color: #3498db; font-size: 1.2em;">CATEGORICAL VARIABLES</p>
+                <ul>
+                    <li><b>Nominal:</b> Categories with NO natural ordering
+                        <br><span style="margin-left: 20px; font-size: 0.9em;">Examples: Smoking status (Y/N), Department, Color</span>
+                    </li>
+                    <li><b>Ordinal:</b> Categories with natural ordering
+                        <br><span style="margin-left: 20px; font-size: 0.9em;">Examples: Course rating (1-5), Grade level</span>
+                    </li>
+                </ul>
+                
+                <p style="font-weight: bold; color: #3498db; font-size: 1.2em; margin-top: 15px;">NUMERICAL VARIABLES</p>
+                <ul>
+                    <li><b>Discrete:</b> Countable values
+                        <br><span style="margin-left: 20px; font-size: 0.9em;">Examples: Number of siblings, number of shoes</span>
+                    </li>
+                    <li><b>Continuous:</b> Values in an interval
+                        <br><span style="margin-left: 20px; font-size: 0.9em;">Examples: Weekly study hours, weight in pounds</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="subsection">
+                <h3>Variable Relationships</h3>
+                <p><b>Explanatory Variable:</b> Predicts or causes changes (independent variable)</p>
+                <p><b>Response Variable:</b> What you measure as the outcome (dependent variable)</p>
+                <p><b>Association:</b> When two variables show connection with one another</p>
+                <p><b>Independent:</b> No evident connection between variables</p>
+            </div>
+
+            <div class="subsection">
+                <h3>Study Types</h3>
+                <p><b>Observational Study:</b></p>
+                <ul>
+                    <li>Measure/survey without affecting subjects</li>
+                    <li>Can determine ASSOCIATION only</li>
+                    <li>Association does NOT imply causation</li>
+                </ul>
+                
+                <p style="margin-top: 15px;"><b>Experiment:</b></p>
+                <ul>
+                    <li>Assign treatments to groups</li>
+                    <li>Actively manipulate explanatory variable</li>
+                    <li>Can determine CAUSAL relationships</li>
+                    <li><span class="highlight">ONLY experiments can show causation!</span></li>
+                </ul>
+            </div>
+
+            <div class="subsection">
+                <h3>Sampling Methods</h3>
+                <p><b>Simple Random Sampling (SRS):</b></p>
+                <ul>
+                    <li>Each observational unit has EQUAL chance of selection</li>
+                    <li>Get numbered list, randomly select</li>
+                </ul>
+                
+                <p style="margin-top: 15px;"><b>Stratified Sampling:</b></p>
+                <ul>
+                    <li>Divide population into STRATA (groups with similar units)</li>
+                    <li>Randomly select from EACH stratum</li>
+                </ul>
+                
+                <p style="margin-top: 15px;"><b>Cluster Sampling:</b></p>
+                <ul>
+                    <li>Divide population into CLUSTERS (groups with diverse units)</li>
+                    <li>Randomly select SOME clusters</li>
+                    <li>Include ALL units from selected clusters</li>
+                </ul>
+            </div>
+
+            <div class="subsection">
+                <h3>Bias Types</h3>
+                <p><b>Sampling Bias:</b> Some members less likely to be selected</p>
+                <p><b>Nonresponse Bias:</b> Some members don't respond</p>
+                <p><b>Response Bias:</b> False or inaccurate answers given</p>
+            </div>
+
+            <div class="subsection">
+                <h3>Confounding Variables</h3>
+                <p><b>Confounding Variable:</b> Related to BOTH explanatory and response variables</p>
+                <p>When confounded with explanatory variable, effects cannot be distinguished</p>
+                <p><b>Lurking Variable:</b> May affect response but not considered in study design</p>
+            </div>
+
+            <div class="subsection">
+                <h3>Principles of Experimental Design</h3>
+                <p><b>Controlling:</b> Assign treatments, control other differences</p>
+                <p><b>Randomization:</b> Randomly assign subjects to treatment groups</p>
+                <p><b>Replication:</b> Collect sufficiently large sample</p>
+                <p><b>Blocking:</b> Group by suspected influential variable, then randomize within blocks</p>
+                <p><b>Blind Study:</b> Patients don't know their treatment</p>
+                <p><b>Double-Blind Study:</b> Both patients AND researchers don't know treatment</p>
+                <p><b>Placebo:</b> Fake treatment (e.g., sugar pill)</p>
+                <p><b>Placebo Effect:</b> Improvement from belief treatment will work</p>
+            </div>
+        </div>
+
+        <!-- CHAPTER 2 -->
+        <div class="section">
+            <h2>CHAPTER 2: SUMMARIZING DATA</h2>
+
+            <div class="subsection">
+                <h3>Scatterplots</h3>
+                <p><b>Scatterplot:</b> Plot of (x, y) for two numerical variables</p>
+                <ul>
+                    <li>x-axis: Explanatory variable</li>
+                    <li>y-axis: Response variable</li>
+                </ul>
+                <p><b>Relationships:</b> Linear vs. Nonlinear</p>
+                <p><b>Strength:</b> Strong (points close to pattern) vs. Weak (scattered)</p>
+                <p><b>Direction:</b> Positive (both increase) vs. Negative (one increases, other decreases)</p>
+            </div>
+
+            <div class="subsection">
+                <h3>Measures of Center</h3>
+                
+                <div class="formula-box">
+                    <p style="font-weight: bold; font-size: 1.2em;">MEAN (Average)</p>
+                    <p class="formula">Sample Mean: x̄ = Σx/n</p>
+                    <p class="formula">Population Mean: μ = Σx/N</p>
+                    <ul style="margin-top: 10px;">
+                        <li>Mean is center of gravity</li>
+                        <li>Affected by outliers (NOT robust)</li>
+                    </ul>
+                </div>
+
+                <div class="formula-box">
+                    <p style="font-weight: bold; font-size: 1.2em;">MEDIAN (Middle Value)</p>
+                    <ul>
+                        <li>Order data from smallest to largest</li>
+                        <li>If n is odd: exact middle value</li>
+                        <li>If n is even: average of two middle values</li>
+                        <li>50th percentile</li>
+                        <li>NOT affected by outliers (ROBUST)</li>
+                    </ul>
+                </div>
+
+                <div class="formula-box">
+                    <p style="font-weight: bold; font-size: 1.2em;">MODE</p>
+                    <p>Most frequent value in dataset</p>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Measures of Variability</h3>
+                
+                <div class="formula-box-green">
+                    <p style="font-weight: bold; font-size: 1.2em;">RANGE</p>
+                    <p class="formula">Range = Maximum - Minimum</p>
+                </div>
+
+                <div class="formula-box-green">
+                    <p style="font-weight: bold; font-size: 1.2em;">INTERQUARTILE RANGE (IQR)</p>
+                    <p class="formula">IQR = Q₃ - Q₁</p>
+                    <ul style="margin-top: 10px;">
+                        <li>Middle 50% of data</li>
+                        <li>NOT affected by outliers (ROBUST)</li>
+                    </ul>
+                </div>
+
+                <div class="formula-box-green">
+                    <p style="font-weight: bold; font-size: 1.2em;">VARIANCE</p>
+                    <p class="formula">Sample Variance: s² = Σ(x - x̄)²/(n - 1)</p>
+                    <p class="formula">Population Variance: σ² = Σ(x - μ)²/N</p>
+                    <p style="margin-top: 10px;">Average squared distance from mean</p>
+                </div>
+
+                <div class="formula-box-green">
+                    <p style="font-weight: bold; font-size: 1.2em;">STANDARD DEVIATION</p>
+                    <p class="formula">Sample SD: s = √[Σ(x - x̄)²/(n - 1)]</p>
+                    <p class="formula">Population SD: σ = √[Σ(x - μ)²/N]</p>
+                    <ul style="margin-top: 10px;">
+                        <li>Average distance from mean</li>
+                        <li>~95% of data within 2 standard deviations of mean</li>
+                        <li>Affected by outliers (NOT robust)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Five-Number Summary</h3>
+                <p style="font-size: 1.2em; font-weight: bold;">Min, Q₁, Median, Q₃, Max</p>
+                <ul>
+                    <li>Q₁ (First Quartile): 25th percentile - 25% below, 75% above</li>
+                    <li>Q₂ (Median): 50th percentile - 50% below, 50% above</li>
+                    <li>Q₃ (Third Quartile): 75th percentile - 75% below, 25% above</li>
+                </ul>
+            </div>
+
+            <div class="subsection">
+                <h3>Outlier Detection: 1.5 × IQR Rule</h3>
+                <div class="formula-box-yellow">
+                    <p class="formula">Lower Fence = Q₁ - 1.5(IQR)</p>
+                    <p class="formula">Upper Fence = Q₃ + 1.5(IQR)</p>
+                    <p style="margin-top: 10px; font-weight: bold;">Any value OUTSIDE these fences is an outlier</p>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Distribution Shapes</h3>
+                <p><b>Symmetric:</b> Mean ≈ Median</p>
+                <p><b>Right-Skewed:</b> Mean &gt; Median (tail extends right)</p>
+                <p><b>Left-Skewed:</b> Mean &lt; Median (tail extends left)</p>
+                <p><b>Unimodal:</b> One peak</p>
+                <p><b>Bimodal:</b> Two peaks</p>
+                <p><b>Multimodal:</b> Three or more peaks</p>
+            </div>
+
+            <div class="subsection">
+                <h3>Robust Statistics</h3>
+                <p><b>Robust statistics:</b> Largely unaffected by outliers</p>
+                <div class="important">
+                    <p><b>Median</b> is ROBUST, <b>Mean</b> is NOT</p>
+                    <p><b>IQR</b> is ROBUST, <b>Standard Deviation</b> is NOT</p>
+                </div>
+                <p style="margin-top: 15px;"><b>When to use:</b></p>
+                <ul>
+                    <li>Symmetric with no outliers: Use Mean &amp; SD</li>
+                    <li>Skewed or has outliers: Use Median &amp; IQR</li>
+                </ul>
+            </div>
+
+            <div class="subsection">
+                <h3>Categorical Data</h3>
+                <p><b>Frequency:</b> Count in each category</p>
+                <p><b>Relative Frequency:</b> Proportion = count/n</p>
+                <p><b>Contingency Table:</b> Summarizes two categorical variables</p>
+                <p><b>Conditional Proportion:</b> Proportion within a specific group</p>
+                <p style="font-weight: bold; margin-top: 15px;">Variables are ASSOCIATED if response distribution differs across explanatory groups</p>
+            </div>
+        </div>
+
+        <!-- CHAPTER 3 -->
+        <div class="section">
+            <h2>CHAPTER 3: PROBABILITY</h2>
+
+            <div class="subsection">
+                <h3>Basic Definitions</h3>
+                <p><b>Experiment:</b> Action that leads to an outcome</p>
+                <p><b>Sample Space (S):</b> Set of ALL possible outcomes</p>
+                <p><b>Event:</b> Subset of sample space</p>
+                <p><b>Probability:</b> 0 ≤ P(A) ≤ 1, P(S) = 1</p>
+            </div>
+
+            <div class="subsection">
+                <h3>Basic Probability Formula</h3>
+                <div class="formula-box-purple">
+                    <p class="formula">P(A) = # of outcomes in A / total # of outcomes</p>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Complement</h3>
+                <div class="formula-box-purple">
+                    <p class="formula">P(Aᶜ) = 1 - P(A)</p>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Addition Rule (OR)</h3>
+                <div class="formula-box-purple">
+                    <p style="font-weight: bold;">GENERAL:</p>
+                    <p class="formula">P(A or B) = P(A) + P(B) - P(A ∩ B)</p>
+                </div>
+                <div class="formula-box-purple">
+                    <p style="font-weight: bold;">DISJOINT:</p>
+                    <p class="formula">P(A or B) = P(A) + P(B)</p>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Independent Events</h3>
+                <p><b>Three equivalent conditions:</b></p>
+                <ul>
+                    <li>P(A ∩ B) = P(A) · P(B)</li>
+                    <li>P(A|B) = P(A)</li>
+                    <li>P(B|A) = P(B)</li>
+                </ul>
+                <div class="warning">
+                    <p><b>Disjoint ≠ Independent!</b></p>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Multiplication Rule (AND)</h3>
+                <div class="formula-box-purple">
+                    <p style="font-weight: bold;">GENERAL:</p>
+                    <p class="formula">P(A and B) = P(A) · P(B|A)</p>
+                </div>
+                <div class="formula-box-purple">
+                    <p style="font-weight: bold;">INDEPENDENT:</p>
+                    <p class="formula">P(A and B) = P(A) · P(B)</p>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Conditional Probability</h3>
+                <div class="formula-box-purple">
+                    <p class="formula">P(A|B) = P(A ∩ B) / P(B)</p>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Bayes Theorem</h3>
+                <div class="formula-box-purple">
+                    <p class="formula">P(Aᵢ|B) = [P(Aᵢ) · P(B|Aᵢ)] / P(B)</p>
+                    <div class="tip">
+                        <p><b>Use tree diagrams!</b></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Random Variables</h3>
+                <div class="formula-box">
+                    <p style="font-weight: bold;">EXPECTED VALUE:</p>
+                    <p class="formula">E(X) = μ = Σ[x · P(x)]</p>
+                </div>
+                <div class="formula-box">
+                    <p style="font-weight: bold;">VARIANCE:</p>
+                    <p class="formula">Var(X) = σ² = Σ[(x - μ)² · P(x)]</p>
+                </div>
+                <div class="formula-box">
+                    <p style="font-weight: bold;">STANDARD DEVIATION:</p>
+                    <p class="formula">SD(X) = σ = √Var(X)</p>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Linear Transformation: Y = a + bX</h3>
+                <div class="formula-box-orange">
+                    <p class="formula">E(Y) = a + b · E(X)</p>
+                    <p class="formula">Var(Y) = b² · Var(X)</p>
+                    <p class="formula">SD(Y) = |b| · SD(X)</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CHAPTER 4 -->
+        <div class="section">
+            <h2>CHAPTER 4: DISTRIBUTIONS</h2>
+
+            <div class="subsection">
+                <h3>Normal Distribution</h3>
+                <p class="formula" style="font-size: 1.5em;">X ~ N(μ, σ)</p>
+                
+                <div class="formula-box-red">
+                    <p style="font-weight: bold; font-size: 1.3em;">68-95-99.7 RULE:</p>
+                    <p class="formula">68% within μ ± 1σ</p>
+                    <p class="formula">95% within μ ± 2σ</p>
+                    <p class="formula">99.7% within μ ± 3σ</p>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Z-Score</h3>
+                <div class="formula-box">
+                    <p class="formula" style="font-size: 1.8em;">Z = (X - μ) / σ</p>
+                </div>
+                <div class="formula-box">
+                    <p class="formula" style="font-size: 1.8em;">X = μ + Zσ</p>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Finding Probabilities</h3>
+                <div class="formula-box-green">
+                    <p class="formula">P(Z &gt; z) = 1 - P(Z &lt; z)</p>
+                    <p class="formula">P(a &lt; Z &lt; b) = P(Z &lt; b) - P(Z &lt; a)</p>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Common Z-Values</h3>
+                <div class="formula-box-yellow">
+                    <p>z = -2: 0.0228 | z = -1: 0.1587 | z = 0: 0.5000</p>
+                    <p>z = 1: 0.8413 | z = 2: 0.9772 | z = 3: 0.9987</p>
+                    <p style="margin-top: 10px;"><b>Percentiles:</b></p>
+                    <p>90th: 1.28 | 95th: 1.645 | 97.5th: 1.96 | 99th: 2.33</p>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Binomial Distribution</h3>
+                <p class="formula" style="font-size: 1.5em;">X ~ Bin(n, p)</p>
+                
+                <div class="formula-box-red">
+                    <p style="font-weight: bold;">CONDITIONS (ALL 4):</p>
+                    <ol>
+                        <li>Fixed number of trials (n)</li>
+                        <li>Two outcomes: Success or Failure</li>
+                        <li>Independent trials</li>
+                        <li>Same probability (p) each trial</li>
+                    </ol>
+                </div>
+
+                <div class="formula-box-purple">
+                    <p style="font-weight: bold;">BINOMIAL FORMULA:</p>
+                    <p class="formula" style="font-size: 1.6em;">P(X = k) = C(n,k) · pᵏ · (1-p)ⁿ⁻ᵏ</p>
+                    <p style="margin-top: 10px;">Where C(n,k) = n! / [k!(n-k)!]</p>
+                </div>
+
+                <div class="formula-box-purple">
+                    <p style="font-weight: bold;">BINOMIAL MEAN AND VARIANCE:</p>
+                    <p class="formula" style="font-size: 1.6em;">Mean: μ = np</p>
+                    <p class="formula" style="font-size: 1.6em;">Variance: σ² = np(1-p)</p>
+                    <p class="formula" style="font-size: 1.6em;">SD: σ = √[np(1-p)]</p>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Sample Proportion</h3>
+                <div class="formula-box">
+                    <p class="formula" style="font-size: 1.6em;">p̂ = X/n</p>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Normal Approximation to Binomial</h3>
+                
+                <div class="formula-box-red">
+                    <p style="font-weight: bold;">CONDITIONS:</p>
+                    <p class="formula" style="font-size: 1.6em;">np ≥ 10 AND n(1-p) ≥ 10</p>
+                    <p style="margin-top: 15px;">Then:</p>
+                    <p class="formula">X ~ Bin(n,p) ≈ N(np, np(1-p))</p>
+                </div>
+
+                <div class="formula-box-orange">
+                    <p style="font-weight: bold;">CONTINUITY CORRECTION:</p>
+                    <p class="formula">P(X = k) ≈ P(k - 0.5 &lt; Y &lt; k + 0.5)</p>
+                    <p class="formula">P(X ≤ k) ≈ P(Y &lt; k + 0.5)</p>
+                    <p class="formula">P(X ≥ k) ≈ P(Y &gt; k - 0.5)</p>
+                    <p class="formula">P(X &lt; k) ≈ P(Y &lt; k - 0.5)</p>
+                    <p class="formula">P(X &gt; k) ≈ P(Y &gt; k + 0.5)</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- TIPS -->
+        <div class="section">
+            <h2>IMPORTANT TIPS</h2>
+
+            <div class="subsection">
+                <h3>Key Distinctions</h3>
+                <div class="warning">
+                    <p><b>Association ≠ Causation</b> (Only experiments show causation!)</p>
+                </div>
+                <div class="warning">
+                    <p><b>Disjoint ≠ Independent</b> (Disjoint cannot be independent)</p>
+                </div>
+                <div class="warning">
+                    <p><b>P(A|B) ≠ P(B|A)</b> in general</p>
+                </div>
+                <div class="warning">
+                    <p><b>Variance: Use (n-1) for sample, N for population</b></p>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>When to Use What</h3>
+                <ul>
+                    <li><b>Mean &amp; SD:</b> Symmetric data, no outliers</li>
+                    <li><b>Median &amp; IQR:</b> Skewed data or outliers</li>
+                    <li><b>Normal:</b> Continuous, symmetric, bell-shaped</li>
+                    <li><b>Binomial:</b> Fixed trials, binary, independent, same p</li>
+                </ul>
+            </div>
+
+            <div class="subsection">
+                <h3>Problem-Solving Steps</h3>
+                <ol>
+                    <li>Define variable (Let X = ...)</li>
+                    <li>Check conditions</li>
+                    <li>Identify distribution</li>
+                    <li>Set up formula</li>
+                    <li>Calculate</li>
+                    <li>Interpret with units</li>
+                </ol>
+            </div>
+
+            <div class="subsection">
+                <h3>Always Remember</h3>
+                <ul>
+                    <li>Include units in answers</li>
+                    <li>Check if answer makes sense</li>
+                    <li>Draw diagrams (Venn, tree, boxplot)</li>
+                    <li>Check ALL conditions before formulas</li>
+                    <li>Use continuity correction for binomial approximation</li>
+                </ul>
+            </div>
+
+            <div class="subsection">
+                <h3>Calculator Tips</h3>
+                <p><b>Binomial:</b></p>
+                <ul>
+                    <li>binompdf(n, p, k) for P(X = k)</li>
+                    <li>binomcdf(n, p, k) for P(X ≤ k)</li>
+                </ul>
+                <p style="margin-top: 10px;"><b>Normal:</b></p>
+                <ul>
+                    <li>normalcdf(lower, upper, μ, σ)</li>
+                    <li>invNorm(area, μ, σ)</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- EXAM INFO -->
+        <div class="exam-info">
+            <h2 style="text-align: center; margin-bottom: 20px;">EXAM INFORMATION</h2>
+            <p><b>Time:</b> 2:30 PM to 3:45 PM</p>
+            <p><b>Format:</b> Paper exam only</p>
+            <p style="margin-top: 15px;"><b>Materials Allowed:</b></p>
+            <ul>
+                <li>Pencil (REQUIRED)</li>
+                <li>Calculator (NO phones/devices)</li>
+                <li>ONE 8×11 notes sheet (ONE SIDE ONLY)</li>
+            </ul>
+            <p style="margin-top: 15px;"><b>Rules:</b></p>
+            <ul>
+                <li>No make-up exams (emergencies only)</li>
+                <li>No bathroom breaks during exam</li>
+            </ul>
+        </div>
+
+        <!-- MEMORY AIDS -->
+        <div class="memory-aid">
+            <h2 style="text-align: center; margin-bottom: 20px;">MEMORY AIDS</h2>
+            <p style="font-size: 1.1em; margin: 10px 0;"><b>SOCS:</b> Shape, Outliers, Center, Spread</p>
+            <p style="font-size: 1.1em; margin: 10px 0;"><b>BINS:</b> Binary, Independent, N trials, Same p</p>
+            <p style="font-size: 1.1em; margin: 10px 0;"><b>"When in doubt, draw it out!"</b></p>
+            <p style="font-size: 1.1em; margin: 10px 0;"><b>Robust MIQR:</b> Median and IQR are robust</p>
+            <p style="font-size: 1.1em; margin: 10px 0;"><b>68-95-99.7:</b> 1σ, 2σ, 3σ for normal</p>
+        </div>
+
+        <!-- GOOD LUCK -->
+        <div class="good-luck">
+            GOOD LUCK ON YOUR EXAM!
+            <br>
+            <span style="font-size: 0.6em; margin-top: 10px; display: block;">You got this!</span>
+        </div>
+
+        <footer style="text-align: center; margin-top: 40px; padding: 20px; color: #666; border-top: 2px solid #ddd;">
+            <p>MATH 338 - Statistics | Exam 1 Study Guide</p>
+            <p style="font-size: 0.9em; margin-top: 5px;">Created for comprehensive exam preparation</p>
+        </footer>
+    </div>
+</body>
+</html>
